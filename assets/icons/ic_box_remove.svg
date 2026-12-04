@@ -1,0 +1,20 @@
+<svg width="78" height="78" viewBox="0 0 78 78" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g>
+<g>
+<path d="M10.3025 24.18L39 40.7875L67.5025 24.2774" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39 70.2325V40.7549" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M70.2325 29.8025V48.1976C70.2325 48.3601 70.2325 48.49 70.2 48.6525C67.925 46.67 65 45.5001 61.75 45.5001C58.695 45.5001 55.8675 46.5726 53.625 48.3601C50.635 50.7326 48.75 54.4051 48.75 58.5001C48.75 60.9376 49.4325 63.2451 50.635 65.1951C50.9275 65.7151 51.285 66.2026 51.675 66.6576L45.7275 69.9401C42.0225 72.0201 35.9775 72.0201 32.2725 69.9401L14.9175 60.3201C10.985 58.1426 7.76755 52.6826 7.76755 48.1976V29.8025C7.76755 25.3175 10.985 19.8576 14.9175 17.6801L32.2725 8.06C35.9775 5.98 42.0225 5.98 45.7275 8.06L63.0825 17.6801C67.015 19.8576 70.2325 25.3175 70.2325 29.8025Z" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g>
+<path d="M74.75 58.5C74.75 60.9375 74.0675 63.245 72.865 65.195C72.1825 66.365 71.305 67.405 70.2975 68.25C68.0225 70.2975 65.0325 71.5 61.75 71.5C57.005 71.5 52.8775 68.965 50.635 65.195C49.4325 63.245 48.75 60.9375 48.75 58.5C48.75 54.405 50.635 50.7325 53.625 48.36C55.8675 46.5725 58.695 45.5 61.75 45.5C68.9325 45.5 74.75 51.3175 74.75 58.5Z" stroke="currentColor" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<g>
+<path d="M65.2275 61.8799L58.3375 55.0225" stroke="currentColor" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M65.1625 55.1201L58.2725 61.9775" stroke="currentColor" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g opacity="0">
+</g>
+</g>
+</svg>

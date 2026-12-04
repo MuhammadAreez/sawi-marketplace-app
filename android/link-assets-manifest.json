@@ -1,0 +1,37 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Jost-Bold.ttf",
+      "sha1": "f91388b4fa8534b13cd2966d86570b6ab2ad4404"
+    },
+    {
+      "path": "assets/fonts/Jost-Medium.ttf",
+      "sha1": "41619750a531ea6499ff5783938c86f88c93f5cb"
+    },
+    {
+      "path": "assets/fonts/Jost-Regular.ttf",
+      "sha1": "c28fee8a72bfce81ed8b31e841de01a7b790e59d"
+    },
+    {
+      "path": "assets/fonts/Jost-SemiBold.ttf",
+      "sha1": "29018a35ff4d708e9100f9ae7f7b884a23a45824"
+    },
+    {
+      "path": "assets/fonts/Outfit-Bold.ttf",
+      "sha1": "9877e96266c83a54bba755e34a1b0321683470da"
+    },
+    {
+      "path": "assets/fonts/Outfit-Medium.ttf",
+      "sha1": "04b990725e225563b2f83544f112f21b2f554d3c"
+    },
+    {
+      "path": "assets/fonts/Outfit-Regular.ttf",
+      "sha1": "770c5ce93b94c99076f466966846be2fd1cca8b6"
+    },
+    {
+      "path": "assets/fonts/Outfit-SemiBold.ttf",
+      "sha1": "192a42de1c80e1e6897ee285695f7cfa83bcdbd3"
+    }
+  ]
+}
